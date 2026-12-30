@@ -1,0 +1,33 @@
+# Unity makes these again by itself
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Bb]uild/
+[Bb]uilds/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+
+# Editor files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.booproj
+
+# Built apps and videos: too big, add them to a GitHub release instead
+*.apk
+*.aab
+*.mp4
+*.unitypackage
+
+# Never upload signing keys
+*.keystore
+*.jks

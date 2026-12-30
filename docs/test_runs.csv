@@ -1,0 +1,11 @@
+Run,Person,What we changed,What happened,Result (back on the box within 1 s)
+1,A,"Normal light, turning the box",Short slip at 37.8 s,Pass
+2,B,"Different person, normal light, box held low",No clear slip,Pass
+3,A,"Normal light, mostly one hand",Short slip at 29 s,Pass
+4,A,Lights off,Short slip at 27 s,Pass
+5,A,"Lights off, quick turning",Slip of about 0.75 s,Pass
+6,A,"Dark, then lights on",Short slip at 24 s,Pass
+7,A,"Different position, box at the edge of view",No clear slip,Pass
+8,A,Fast one-handed movement,Short slip at 14 s,Pass
+9,A,Hands covering the markers,Off the box for more than 1 s from 28.5 s,Fail
+10,A,"Box left on the desk, looked away and came back",No clear slip,Pass
