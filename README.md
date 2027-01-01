@@ -10,8 +10,6 @@ Pick up a real box while wearing a Meta Quest 3, and in VR you are holding a swo
 |W. P. A. Amarasekara|22/ENG/162|
 |K. B. G. T. Jayasooriya|22/ENG/081|
 
-**Demo video (2 minutes):** https://drive.google.com/file/d/1aGfXFDvxVvJno-PMKnJdRQEjCW5b-5Js/view?usp=sharing
-
 ## How it works
 
 1. **Camera:** read the Quest 3 passthrough image (1280 x 960) and the headset pose at that moment.
